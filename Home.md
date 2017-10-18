@@ -20,6 +20,7 @@ Agenda:
     - Hi, my name is Eric Herberholz, and I met Dave 6 years ago at Community Leadership Summit West, now known as CLSx San Francisco Bay Area. In Portland every year there is a CLS international contiguous with OSCON. 
     - My journey to cloud computing started at HP, where I worked for 11 years, specializing in their Partitioning Continuum. 
     - Previous to HP, I worked on a global private WAN, where I met Steve Jobs thanks to the Lt Colonel for whom I worked. 
+    - This AWS, Google Cloud and Microsoft Azure is new to me, and I hope to learn more from you as we journey together
 
 - What 
     - We are all learning today about simple server app deployment using AWS. In the near future, we will be covering Google Cloud, MS Azure and more. 
